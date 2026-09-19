@@ -1,0 +1,19 @@
+{
+  "TRIP-001": {
+    "traveler": "Sara",
+    "language": "fr",
+    "preference": "balanced",
+    "budget_remaining_eur": 150,
+    "legs": [
+      {"id": "L1", "mode": "flight", "carrier": "SampleAir", "carrier_country": "FR", "code": "XY101",
+       "origin": {"code": "TUN", "city": "Tunis", "country": "TN", "lat": 36.851, "lon": 10.227},
+       "destination": {"code": "CDG", "city": "Paris", "country": "FR", "lat": 49.0097, "lon": 2.5479},
+       "departs": "2026-10-12T08:00:00+01:00", "arrives": "2026-10-12T11:15:00+02:00", "price_eur": 140, "min_connection_min": 60},
+      {"id": "L2", "mode": "train", "carrier": "SampleRail", "carrier_country": "FR", "code": "TGV-6601",
+       "origin": {"code": "CDG", "city": "Paris", "country": "FR", "lat": 49.0097, "lon": 2.5714},
+       "destination": {"code": "LYP", "city": "Lyon", "country": "FR", "lat": 45.7606, "lon": 4.8590},
+       "departs": "2026-10-12T13:05:00+02:00", "arrives": "2026-10-12T15:05:00+02:00", "price_eur": 65, "min_connection_min": 0}
+    ],
+    "hotel": {"name": "Hôtel Demo Lyon", "city": "Lyon", "checkin_until": "22:00", "contact": "reception@hotel-demo.example"}
+  }
+}

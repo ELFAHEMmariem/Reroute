@@ -1,0 +1,31 @@
+services:
+  n8n:
+    image: n8nio/n8n:latest
+    ports: ["5678:5678"]
+    environment:
+      - GENERIC_TIMEZONE=Africa/Tunis
+      - TZ=Africa/Tunis
+      - N8N_SECURE_COOKIE=false          # local http only — remove behind TLS
+      - N8N_DIAGNOSTICS_ENABLED=false
+    volumes: ["n8n_data:/home/node/.n8n"]
+    depends_on: [mcp-server, mailpit]
+
+  mcp-server:
+    build: ./mcp_server
+    environment:
+      - MCP_TOKEN=${MCP_TOKEN:?set MCP_TOKEN in .env}
+      - OLLAMA_URL=${OLLAMA_URL:-}          # optional: local embeddings, e.g. http://host.docker.internal:11434
+    ports: ["8000:8000"]
+    volumes:
+      - ./data:/app/data:ro
+      - mcp_state:/state
+      - chroma_model_cache:/root/.cache/chroma
+
+  mailpit:                                 # local SMTP sink + web UI for e-mail output
+    image: axllent/mailpit
+    ports: ["8025:8025", "1025:1025"]
+
+volumes:
+  n8n_data:
+  mcp_state:
+  chroma_model_cache:

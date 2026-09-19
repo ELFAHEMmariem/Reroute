@@ -1,0 +1,1 @@
+{"id":"EVT-2001","trip_id":"TRIP-001","leg_id":"L1","type":"delay","delay_minutes":95,"cause":"technical","source":"airline-app","message":"Flight XY101 is delayed by 95 minutes due to a technical check."}
