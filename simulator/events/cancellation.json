@@ -1,1 +1,0 @@
-{"id":"EVT-2002","trip_id":"TRIP-001","leg_id":"L1","type":"cancellation","cancelled":true,"cause":"technical","notice_days":0,"source":"airline-app","message":"Flight XY101 has been cancelled."}

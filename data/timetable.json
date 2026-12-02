@@ -1,9 +1,0 @@
-[
-  {"id": "TGV-6607", "mode": "train", "provider": "SampleRail", "origin": "CDG", "destination": "LYP", "departs": "2026-10-12T14:05:00+02:00", "arrives": "2026-10-12T16:05:00+02:00", "price_eur": 59},
-  {"id": "TGV-6611", "mode": "train", "provider": "SampleRail", "origin": "CDG", "destination": "LYP", "departs": "2026-10-12T15:05:00+02:00", "arrives": "2026-10-12T17:05:00+02:00", "price_eur": 48},
-  {"id": "TGV-6617", "mode": "train", "provider": "SampleRail", "origin": "CDG", "destination": "LYP", "departs": "2026-10-12T16:35:00+02:00", "arrives": "2026-10-12T18:35:00+02:00", "price_eur": 39},
-  {"id": "TGV-6623", "mode": "train", "provider": "SampleRail", "origin": "CDG", "destination": "LYP", "departs": "2026-10-12T18:05:00+02:00", "arrives": "2026-10-12T20:05:00+02:00", "price_eur": 45},
-  {"id": "XY105", "mode": "flight", "provider": "SampleAir", "origin": "TUN", "destination": "CDG", "departs": "2026-10-12T12:30:00+01:00", "arrives": "2026-10-12T15:45:00+02:00", "price_eur": 175},
-  {"id": "ZZ330", "mode": "flight", "provider": "DemoJet", "origin": "TUN", "destination": "CDG", "departs": "2026-10-12T16:45:00+01:00", "arrives": "2026-10-12T20:05:00+02:00", "price_eur": 120},
-  {"id": "XY109", "mode": "flight", "provider": "SampleAir", "origin": "TUN", "destination": "CDG", "departs": "2026-10-12T19:40:00+01:00", "arrives": "2026-10-12T22:55:00+02:00", "price_eur": 99}
-]
